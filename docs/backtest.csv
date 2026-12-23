@@ -1,0 +1,289 @@
+country,start,model,MAE,RMSE
+World,2021-03-01,No change,14743.2,19152.0
+World,2021-03-01,ARIMA,6994.1,8270.9
+World,2021-03-01,LSTM,10457.0,11332.5
+World,2021-06-01,No change,76284.7,84654.7
+World,2021-06-01,ARIMA,18762.1,22137.3
+World,2021-06-01,LSTM,20509.5,25032.4
+World,2021-09-01,No change,46275.7,56066.3
+World,2021-09-01,ARIMA,36720.1,46073.8
+World,2021-09-01,LSTM,5579.0,7069.4
+World,2021-12-01,No change,30681.9,34494.8
+World,2021-12-01,ARIMA,25403.8,28122.7
+World,2021-12-01,LSTM,61524.1,72827.1
+World,2022-03-01,No change,40728.7,54567.4
+World,2022-03-01,ARIMA,219803.3,263098.2
+World,2022-03-01,LSTM,65482.5,81736.9
+World,2022-06-01,No change,13494.5,16237.9
+World,2022-06-01,ARIMA,59219.1,71201.4
+World,2022-06-01,LSTM,59984.4,74653.7
+World,2022-09-01,No change,112007.6,126238.7
+World,2022-09-01,ARIMA,42600.3,51152.6
+World,2022-09-01,LSTM,185065.1,219088.3
+World,2022-12-01,No change,152708.8,240930.7
+World,2022-12-01,ARIMA,133604.2,224366.4
+World,2022-12-01,LSTM,90495.3,106792.3
+World excl. China,2021-03-01,No change,14744.7,19151.8
+World excl. China,2021-03-01,ARIMA,6987.7,8266.2
+World excl. China,2021-03-01,LSTM,10216.9,11089.5
+World excl. China,2021-06-01,No change,76156.9,84503.9
+World excl. China,2021-06-01,ARIMA,18705.3,22057.6
+World excl. China,2021-06-01,LSTM,19778.1,24172.3
+World excl. China,2021-09-01,No change,46274.4,56067.6
+World excl. China,2021-09-01,ARIMA,36715.3,46071.4
+World excl. China,2021-09-01,LSTM,5704.4,7151.1
+World excl. China,2021-12-01,No change,30653.8,34460.3
+World excl. China,2021-12-01,ARIMA,25401.5,28119.8
+World excl. China,2021-12-01,LSTM,61079.6,72276.7
+World excl. China,2022-03-01,No change,52483.7,62236.4
+World excl. China,2022-03-01,ARIMA,225600.4,275173.8
+World excl. China,2022-03-01,LSTM,67235.4,89855.7
+World excl. China,2022-06-01,No change,16269.5,21360.5
+World excl. China,2022-06-01,ARIMA,64587.7,77075.4
+World excl. China,2022-06-01,LSTM,70486.2,86510.2
+World excl. China,2022-09-01,No change,117810.2,132400.9
+World excl. China,2022-09-01,ARIMA,44708.6,53150.2
+World excl. China,2022-09-01,LSTM,195792.1,231212.2
+World excl. China,2022-12-01,No change,57608.5,66090.0
+World excl. China,2022-12-01,ARIMA,38247.8,45658.6
+World excl. China,2022-12-01,LSTM,149437.7,179777.2
+World excl. China and South Korea,2021-03-01,No change,14717.9,19115.7
+World excl. China and South Korea,2021-03-01,ARIMA,6992.7,8262.7
+World excl. China and South Korea,2021-03-01,LSTM,10179.0,11051.3
+World excl. China and South Korea,2021-06-01,No change,76179.2,84519.8
+World excl. China and South Korea,2021-06-01,ARIMA,18789.5,22140.2
+World excl. China and South Korea,2021-06-01,LSTM,19771.0,24146.8
+World excl. China and South Korea,2021-09-01,No change,46298.8,56108.9
+World excl. China and South Korea,2021-09-01,ARIMA,36799.6,46176.5
+World excl. China and South Korea,2021-09-01,LSTM,5248.7,6741.1
+World excl. China and South Korea,2021-12-01,No change,29265.3,32775.6
+World excl. China and South Korea,2021-12-01,ARIMA,24416.1,26955.5
+World excl. China and South Korea,2021-12-01,LSTM,58486.9,69081.9
+World excl. China and South Korea,2022-03-01,No change,95142.8,102322.0
+World excl. China and South Korea,2022-03-01,ARIMA,186532.7,225123.8
+World excl. China and South Korea,2022-03-01,LSTM,21991.8,33034.9
+World excl. China and South Korea,2022-06-01,No change,17591.5,24503.1
+World excl. China and South Korea,2022-06-01,ARIMA,63776.7,76043.6
+World excl. China and South Korea,2022-06-01,LSTM,72496.3,88782.6
+World excl. China and South Korea,2022-09-01,No change,98446.9,110445.0
+World excl. China and South Korea,2022-09-01,ARIMA,45209.2,52882.7
+World excl. China and South Korea,2022-09-01,LSTM,183667.3,214832.9
+World excl. China and South Korea,2022-12-01,No change,54422.8,61637.3
+World excl. China and South Korea,2022-12-01,ARIMA,33190.8,39109.7
+World excl. China and South Korea,2022-12-01,LSTM,146088.8,176009.0
+"World excl. China, South Korea, Japan and Singapore",2021-03-01,No change,14689.0,19068.1
+"World excl. China, South Korea, Japan and Singapore",2021-03-01,ARIMA,6953.3,8239.2
+"World excl. China, South Korea, Japan and Singapore",2021-03-01,LSTM,9466.5,10344.0
+"World excl. China, South Korea, Japan and Singapore",2021-06-01,No change,75081.6,83316.9
+"World excl. China, South Korea, Japan and Singapore",2021-06-01,ARIMA,18656.8,22004.2
+"World excl. China, South Korea, Japan and Singapore",2021-06-01,LSTM,18897.1,23099.6
+"World excl. China, South Korea, Japan and Singapore",2021-09-01,No change,39724.1,48622.4
+"World excl. China, South Korea, Japan and Singapore",2021-09-01,ARIMA,32395.9,41006.0
+"World excl. China, South Korea, Japan and Singapore",2021-09-01,LSTM,6305.9,7695.8
+"World excl. China, South Korea, Japan and Singapore",2021-12-01,No change,29685.4,33281.0
+"World excl. China, South Korea, Japan and Singapore",2021-12-01,ARIMA,24614.1,27186.7
+"World excl. China, South Korea, Japan and Singapore",2021-12-01,LSTM,56363.3,66454.9
+"World excl. China, South Korea, Japan and Singapore",2022-03-01,No change,87451.8,95215.4
+"World excl. China, South Korea, Japan and Singapore",2022-03-01,ARIMA,187829.7,227541.0
+"World excl. China, South Korea, Japan and Singapore",2022-03-01,LSTM,19568.0,31274.6
+"World excl. China, South Korea, Japan and Singapore",2022-06-01,No change,22817.9,31229.8
+"World excl. China, South Korea, Japan and Singapore",2022-06-01,ARIMA,65096.3,76821.9
+"World excl. China, South Korea, Japan and Singapore",2022-06-01,LSTM,79242.9,95879.7
+"World excl. China, South Korea, Japan and Singapore",2022-09-01,No change,42524.3,48172.3
+"World excl. China, South Korea, Japan and Singapore",2022-09-01,ARIMA,18662.2,21827.4
+"World excl. China, South Korea, Japan and Singapore",2022-09-01,LSTM,152645.5,179717.1
+"World excl. China, South Korea, Japan and Singapore",2022-12-01,No change,41739.2,47739.6
+"World excl. China, South Korea, Japan and Singapore",2022-12-01,ARIMA,27861.1,32988.7
+"World excl. China, South Korea, Japan and Singapore",2022-12-01,LSTM,144817.5,173853.3
+High-income countries,2021-03-01,No change,1479.0,2479.1
+High-income countries,2021-03-01,ARIMA,7560.0,8483.1
+High-income countries,2021-03-01,LSTM,22843.4,26297.1
+High-income countries,2021-06-01,No change,11559.3,13097.8
+High-income countries,2021-06-01,ARIMA,2304.3,2605.2
+High-income countries,2021-06-01,LSTM,4818.6,5664.0
+High-income countries,2021-09-01,No change,13365.5,18505.5
+High-income countries,2021-09-01,ARIMA,12256.0,16484.3
+High-income countries,2021-09-01,LSTM,9165.9,10538.4
+High-income countries,2021-12-01,No change,29909.1,33904.8
+High-income countries,2021-12-01,ARIMA,18333.4,20211.1
+High-income countries,2021-12-01,LSTM,108075.5,127294.9
+High-income countries,2022-03-01,No change,40188.8,60482.7
+High-income countries,2022-03-01,ARIMA,180344.2,212250.9
+High-income countries,2022-03-01,LSTM,53704.1,68040.7
+High-income countries,2022-06-01,No change,11098.1,12391.8
+High-income countries,2022-06-01,ARIMA,51415.8,60599.5
+High-income countries,2022-06-01,LSTM,14110.9,18066.0
+High-income countries,2022-09-01,No change,99161.6,111828.0
+High-income countries,2022-09-01,ARIMA,47872.2,56980.0
+High-income countries,2022-09-01,LSTM,209373.2,244024.1
+High-income countries,2022-12-01,No change,44849.4,53074.6
+High-income countries,2022-12-01,ARIMA,30551.5,38393.5
+High-income countries,2022-12-01,LSTM,104556.2,121764.8
+Asia,2021-03-01,No change,6137.1,7649.4
+Asia,2021-03-01,ARIMA,2196.6,3029.1
+Asia,2021-03-01,LSTM,1863.8,2565.4
+Asia,2021-06-01,No change,68355.1,74988.3
+Asia,2021-06-01,ARIMA,3660.8,4110.4
+Asia,2021-06-01,LSTM,57517.9,68244.4
+Asia,2021-09-01,No change,27667.3,31562.4
+Asia,2021-09-01,ARIMA,13988.3,16035.3
+Asia,2021-09-01,LSTM,11204.4,11873.2
+Asia,2021-12-01,No change,4573.2,5211.2
+Asia,2021-12-01,ARIMA,23017.2,25753.6
+Asia,2021-12-01,LSTM,7537.5,8843.5
+Asia,2022-03-01,No change,95494.3,112214.7
+Asia,2022-03-01,ARIMA,23843.8,32660.0
+Asia,2022-03-01,LSTM,72694.8,89344.8
+Asia,2022-06-01,No change,16996.8,17967.0
+Asia,2022-06-01,ARIMA,3692.3,4085.0
+Asia,2022-06-01,LSTM,3787.4,4555.3
+Asia,2022-09-01,No change,76962.6,86684.7
+Asia,2022-09-01,ARIMA,25246.3,29671.3
+Asia,2022-09-01,LSTM,109478.6,132998.2
+Asia,2022-12-01,No change,108485.3,201125.2
+Asia,2022-12-01,ARIMA,104378.7,197199.8
+Asia,2022-12-01,LSTM,99709.2,185561.7
+Upper-middle-income countries,2021-03-01,No change,11589.9,15010.9
+Upper-middle-income countries,2021-03-01,ARIMA,6649.9,8470.0
+Upper-middle-income countries,2021-03-01,LSTM,7067.0,9750.9
+Upper-middle-income countries,2021-06-01,No change,4547.8,6076.2
+Upper-middle-income countries,2021-06-01,ARIMA,5523.2,7354.4
+Upper-middle-income countries,2021-06-01,LSTM,8973.9,11635.4
+Upper-middle-income countries,2021-09-01,No change,26697.1,28743.8
+Upper-middle-income countries,2021-09-01,ARIMA,17750.9,19280.9
+Upper-middle-income countries,2021-09-01,LSTM,19345.7,20811.5
+Upper-middle-income countries,2021-12-01,No change,2952.8,3090.7
+Upper-middle-income countries,2021-12-01,ARIMA,4793.5,5481.9
+Upper-middle-income countries,2021-12-01,LSTM,1631.5,2105.7
+Upper-middle-income countries,2022-03-01,No change,19192.1,22361.5
+Upper-middle-income countries,2022-03-01,ARIMA,10709.1,12708.9
+Upper-middle-income countries,2022-03-01,LSTM,53397.9,68645.5
+Upper-middle-income countries,2022-06-01,No change,2985.9,3580.7
+Upper-middle-income countries,2022-06-01,ARIMA,1999.5,2443.1
+Upper-middle-income countries,2022-06-01,LSTM,28658.4,35618.2
+Upper-middle-income countries,2022-09-01,No change,9490.0,11054.6
+Upper-middle-income countries,2022-09-01,ARIMA,6708.6,8198.3
+Upper-middle-income countries,2022-09-01,LSTM,26005.8,31881.2
+Upper-middle-income countries,2022-12-01,No change,107377.8,194268.5
+Upper-middle-income countries,2022-12-01,ARIMA,105426.5,192714.3
+Upper-middle-income countries,2022-12-01,LSTM,92125.6,178945.9
+Europe,2021-03-01,No change,8458.7,10327.8
+Europe,2021-03-01,ARIMA,2705.5,4248.2
+Europe,2021-03-01,LSTM,11244.7,13849.0
+Europe,2021-06-01,No change,5471.6,6786.8
+Europe,2021-06-01,ARIMA,2442.3,2965.4
+Europe,2021-06-01,LSTM,19288.9,23365.9
+Europe,2021-09-01,No change,2587.0,3898.8
+Europe,2021-09-01,ARIMA,2515.1,3229.2
+Europe,2021-09-01,LSTM,11911.5,14992.9
+Europe,2021-12-01,No change,4807.1,6468.7
+Europe,2021-12-01,ARIMA,7293.5,9183.3
+Europe,2021-12-01,LSTM,18570.5,23922.6
+Europe,2022-03-01,No change,37993.9,40459.1
+Europe,2022-03-01,ARIMA,78621.5,92182.1
+Europe,2022-03-01,LSTM,34998.7,39724.4
+Europe,2022-06-01,No change,14689.6,18928.0
+Europe,2022-06-01,ARIMA,32444.9,37401.9
+Europe,2022-06-01,LSTM,11427.7,14621.2
+Europe,2022-09-01,No change,6657.6,7541.9
+Europe,2022-09-01,ARIMA,3753.2,4246.5
+Europe,2022-09-01,LSTM,42687.7,48336.9
+Europe,2022-12-01,No change,15686.2,17674.6
+Europe,2022-12-01,ARIMA,12275.3,13926.7
+Europe,2022-12-01,LSTM,50401.5,59436.8
+Asia excl. China,2021-03-01,No change,6138.6,7649.6
+Asia excl. China,2021-03-01,ARIMA,2209.2,3050.0
+Asia excl. China,2021-03-01,LSTM,1535.5,2022.2
+Asia excl. China,2021-06-01,No change,68227.2,74837.7
+Asia excl. China,2021-06-01,ARIMA,3766.1,4188.8
+Asia excl. China,2021-06-01,LSTM,59843.8,71002.2
+Asia excl. China,2021-09-01,No change,27666.0,31563.2
+Asia excl. China,2021-09-01,ARIMA,13565.5,15556.3
+Asia excl. China,2021-09-01,LSTM,15213.9,16514.1
+Asia excl. China,2021-12-01,No change,4609.5,5246.8
+Asia excl. China,2021-12-01,ARIMA,23372.5,26162.8
+Asia excl. China,2021-12-01,LSTM,7758.4,9093.9
+Asia excl. China,2022-03-01,No change,82941.2,104226.1
+Asia excl. China,2022-03-01,ARIMA,39764.9,55597.1
+Asia excl. China,2022-03-01,LSTM,72177.3,93348.1
+Asia excl. China,2022-06-01,No change,9210.2,9566.2
+Asia excl. China,2022-06-01,ARIMA,5453.9,7399.9
+Asia excl. China,2022-06-01,LSTM,31505.6,36647.3
+Asia excl. China,2022-09-01,No change,82765.2,92824.5
+Asia excl. China,2022-09-01,ARIMA,26872.1,31321.0
+Asia excl. China,2022-09-01,LSTM,109493.8,132305.1
+Asia excl. China,2022-12-01,No change,13385.0,17664.5
+Asia excl. China,2022-12-01,ARIMA,9421.2,13083.9
+Asia excl. China,2022-12-01,LSTM,7132.8,8285.8
+European Union (27),2021-03-01,No change,9888.6,11484.1
+European Union (27),2021-03-01,ARIMA,5045.5,6813.8
+European Union (27),2021-03-01,LSTM,1817.8,2211.8
+European Union (27),2021-06-01,No change,6945.6,8687.2
+European Union (27),2021-06-01,ARIMA,3160.9,3949.1
+European Union (27),2021-06-01,LSTM,13977.3,17304.5
+European Union (27),2021-09-01,No change,5274.6,6535.1
+European Union (27),2021-09-01,ARIMA,4749.9,5834.6
+European Union (27),2021-09-01,LSTM,13401.9,15921.4
+European Union (27),2021-12-01,No change,4647.4,5283.8
+European Union (27),2021-12-01,ARIMA,11258.6,13055.3
+European Union (27),2021-12-01,LSTM,10288.0,12627.2
+European Union (27),2022-03-01,No change,17829.0,27954.8
+European Union (27),2022-03-01,ARIMA,60629.3,73782.5
+European Union (27),2022-03-01,LSTM,19093.8,22148.3
+European Union (27),2022-06-01,No change,12435.2,15874.8
+European Union (27),2022-06-01,ARIMA,25936.4,29881.1
+European Union (27),2022-06-01,LSTM,12978.5,16623.5
+European Union (27),2022-09-01,No change,9652.1,10569.4
+European Union (27),2022-09-01,ARIMA,5890.6,6559.6
+European Union (27),2022-09-01,LSTM,16786.6,18663.4
+European Union (27),2022-12-01,No change,14379.7,16257.0
+European Union (27),2022-12-01,ARIMA,11882.8,13436.8
+European Union (27),2022-12-01,LSTM,20352.4,24857.8
+North America,2021-03-01,No change,7263.1,8520.1
+North America,2021-03-01,ARIMA,6752.8,7969.2
+North America,2021-03-01,LSTM,14647.3,17155.9
+North America,2021-06-01,No change,5583.6,5952.7
+North America,2021-06-01,ARIMA,1724.3,1949.5
+North America,2021-06-01,LSTM,4312.3,6013.8
+North America,2021-09-01,No change,7156.8,8748.0
+North America,2021-09-01,ARIMA,6790.2,7445.5
+North America,2021-09-01,LSTM,18999.3,20473.3
+North America,2021-12-01,No change,22229.8,25104.2
+North America,2021-12-01,ARIMA,20692.2,23220.7
+North America,2021-12-01,LSTM,26553.9,30346.9
+North America,2022-03-01,No change,20988.2,24078.0
+North America,2022-03-01,ARIMA,4096.5,4606.4
+North America,2022-03-01,LSTM,15513.2,17273.0
+North America,2022-06-01,No change,4328.7,4689.6
+North America,2022-06-01,ARIMA,6805.7,7913.0
+North America,2022-06-01,LSTM,11336.3,11996.5
+North America,2022-09-01,No change,15505.5,18624.9
+North America,2022-09-01,ARIMA,15821.0,18987.9
+North America,2022-09-01,LSTM,35345.9,42693.8
+North America,2022-12-01,No change,11924.8,17115.9
+North America,2022-12-01,ARIMA,10110.0,15119.9
+North America,2022-12-01,LSTM,53525.4,62169.5
+United States,2021-03-01,No change,6609.1,7802.4
+United States,2021-03-01,ARIMA,6686.2,7881.0
+United States,2021-03-01,LSTM,11941.3,14036.2
+United States,2021-06-01,No change,4841.2,5157.9
+United States,2021-06-01,ARIMA,1764.6,1988.3
+United States,2021-06-01,LSTM,2178.7,2483.6
+United States,2021-09-01,No change,6941.5,7288.0
+United States,2021-09-01,ARIMA,6907.8,7257.4
+United States,2021-09-01,LSTM,17352.4,18408.3
+United States,2021-12-01,No change,22513.9,25474.9
+United States,2021-12-01,ARIMA,21481.0,24223.9
+United States,2021-12-01,LSTM,24215.2,27533.3
+United States,2022-03-01,No change,17447.2,20074.7
+United States,2022-03-01,ARIMA,1849.8,2709.0
+United States,2022-03-01,LSTM,13117.8,14798.5
+United States,2022-06-01,No change,3611.5,4679.0
+United States,2022-06-01,ARIMA,5063.4,5247.6
+United States,2022-06-01,LSTM,8841.1,10714.4
+United States,2022-09-01,No change,11734.3,14456.6
+United States,2022-09-01,ARIMA,9736.8,12260.2
+United States,2022-09-01,LSTM,29585.9,36035.5
+United States,2022-12-01,No change,10095.0,15157.4
+United States,2022-12-01,ARIMA,10095.0,15157.4
+United States,2022-12-01,LSTM,42228.1,49051.7

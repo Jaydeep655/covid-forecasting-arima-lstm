@@ -1,0 +1,4 @@
+,times_best,median_error_vs_no_change,share_beating_no_change
+No change,21,1.0,0.0
+ARIMA,57,0.788,0.729
+LSTM,18,1.376,0.406
